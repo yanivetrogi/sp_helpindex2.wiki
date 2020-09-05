@@ -14,3 +14,4 @@ EXEC dbo.sp_helpindex2 @Table = NULL              -- sysname
 
 	
 
+![sp_helpindex2](https://user-images.githubusercontent.com/25765615/92313481-cf679a00-efd4-11ea-8b54-5a5e9ae89932.png)
