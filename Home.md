@@ -10,7 +10,7 @@ The second table presents the missing indexes information along with the stats s
 
 The third table presents the tables columns using sp_columns.
 
-There is an optional input parameter @IndexExtendedInfo that when set true returns more data from sys.dm_db_index_physical_stats such as the avg_fragmentation_in_percent etc.
+There is an optional input parameter @IndexExtendedInfo that when set true returns the avg_fragmentation_in_percent column from sys.dm_db_index_physical_stats. 
 
 
 -- Sample execution
